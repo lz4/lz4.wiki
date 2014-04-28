@@ -1,3 +1,5 @@
+# LZ4 Wiki
+
 Patchy notes
 
 ### Travis CI :
