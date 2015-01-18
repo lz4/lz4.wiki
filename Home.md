@@ -16,6 +16,6 @@ The frame format is documented here :
 
 https://github.com/Cyan4973/lz4/blob/master/LZ4_Frame_Format.html
 http://fastcompression.blogspot.in/2013/04/lz4-streaming-format-final.html
-https://docs.google.com/document/d/1Tdxmn5_2e5p1y4PtXkatLndWVb0R8QARJFe6JI4Keuo/edit
+https://docs.google.com/document/d/1gZbUoLw5hRzJ5Q71oPRN6TO4cRMTZur60qip-TE7BhQ/edit
 
 
