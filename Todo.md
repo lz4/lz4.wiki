@@ -1,6 +1,4 @@
  * Move default block mode to 64 KB linked blocks (r129 ?)
- * lz4frame : LZ4F_compressFrame should not need malloc(), at least for fast version
-   - pretty difficult; might not be possible (at least, not without a specific code to maintain)
  * Document / Comment examples
  * Support content size
  * Fullbench : should work "right of the bow", using synthetic data (datagen)
