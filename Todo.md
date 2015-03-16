@@ -4,6 +4,7 @@
  * Document / Comment examples
  * Support content size
  * Fullbench : should work "right of the bow", using synthetic data (datagen)
+   - with configurable generated size
  * CLI should support long symbols (--options)
  * Add Carlo Medas intermediate compression mode
 
