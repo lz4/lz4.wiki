@@ -3,6 +3,7 @@
    - pretty difficult; might not be possible (at least, not without a specific code to maintain)
  * Document / Comment examples
  * Support content size
+ * Fullbench : should work "right of the bow", using synthetic data (datagen)
  * CLI should support long symbols (--options)
  * Add Carlo Medas intermediate compression mode
 
