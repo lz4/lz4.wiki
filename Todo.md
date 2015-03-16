@@ -2,6 +2,7 @@
  * Readme into lib directory : explain files
  * lz4frame : LZ4F_compressFrame should not need malloc(), at least for fast version
  * Document / Comment examples
+ * Support content size
  * CLI should support long symbols (--options)
  * Add Carlo Medas intermediate compression mode
 
