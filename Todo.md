@@ -4,6 +4,7 @@
  * Update man page
  * Move default block mode to 64 KB linked blocks (r129 ?)
  * Make sparse file support default
+ * More efficient FCS (frame content size) => 1 & 2 bytes
  * Document / Comment examples
  * Fullbench : should work "out of the box", using synthetic data (datagen)
    - with configurable generated size
