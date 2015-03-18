@@ -1,4 +1,5 @@
  * Move default block mode to 64 KB linked blocks (r129 ?)
+ * Make sparse file support default
  * Document / Comment examples
  * Support content size
  * Fullbench : should work "out of the box", using synthetic data (datagen)
