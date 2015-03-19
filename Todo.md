@@ -8,6 +8,7 @@
  * Document / Comment examples
  * Fullbench : should work "out of the box", using synthetic data (datagen)
    - with configurable generated size
+ * New Homepage (on Github, see #55)
  * Add Carlo Medas intermediate compression mode
 
  * LZ4 for Windows : update version & installer
