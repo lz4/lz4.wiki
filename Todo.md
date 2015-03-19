@@ -13,4 +13,4 @@
 
  * LZ4 for Windows : update version & installer
  * New block checksum mode ? (linked block mode)
- * New frame content size modes ?
+ * Multi-threaded compression (lz4io) ?
