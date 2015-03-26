@@ -92,7 +92,7 @@ The following versions compress data blocks using LZ4 compression algorithm in m
 
 ## LZ4 is used by
 
-* __Operating Systems__ : Linux, FreeBSD, Illumos, SmartOS
+* __Operating Systems__ : [Linux](https://github.com/torvalds/linux), [FreeBSD](http://www.freebsd.org/), [Illumos](http://wiki.illumos.org/display/illumos/illumos+Home), [SmartOS](http://smartos.org/)
 * __File Systems__ : OpenZFS, Hammer2, SquashFS, LessFS, LeoFS, Grub
 * __Big Data__ : Hadoop, Cassandra, Hbase, Rarelogic, SparkSpark, Hustle
 * __Search Engine__ : Lucene, Solr, Scalyr, kafka
