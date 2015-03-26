@@ -87,5 +87,5 @@ The following versions compress data blocks using LZ4 compression algorithm in m
 * __Rust__ : by Alex Crichton, at http://alexcrichton.com/rust-compress/compress/lz4/index.html
 * __8088 assembly__ decoder, by Jim Leonard, at http://www.oldskool.org/pc/lz4_8088
 * __6502 & 65C02 assembly__ decoder, by Peter Ferrie, at http://pferrie.host22.com/misc/appleii.htm
-* __Atari XL/XE assembly__ decoder, by xxl, at http://xxl.atari.pl/?p=1524 (*)
+* __Atari XL/XE assembly__ decoder, by xxl, at http://xxl.atari.pl/?p=1524
 * __65c816 assembly__ decoder, by Olivier Zardini, at http://www.brutaldeluxe.fr/products/crossdevtools/lz4/index.html
