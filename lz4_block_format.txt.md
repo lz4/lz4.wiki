@@ -1,6 +1,6 @@
-LZ4 Format Description
-======================
-Last revised: 2015-03-26
+LZ4 Block Format Description
+============================
+Last revised: 2015-03-26;
 Author : Yann Collet
 
 
@@ -16,7 +16,7 @@ It also helps later on for optimizations, compactness, and speed.
 There is no entropy encoder back-end nor framing layer.
 The latter is assumed to be handled by other parts of the system.
 
-This document only describes the format,
+This document only describes the block format,
 not how the LZ4 compressor nor decompressor actually work.
 The correctness of the decompressor should not depend
 on implementation details of the compressor, and vice versa.
