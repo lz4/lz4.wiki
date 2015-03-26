@@ -56,4 +56,4 @@ Benchmark evaluates the compression of reference [Silesia Corpus](http://sun.aei
 
 The LZ4 block compression format is detailed within [lz4_block_format.txt](lz4_block_format.txt).
 
-For interoperability between multiple versions for streaming and file compression scenarios of any size, a frame format has been published : http://fastcompression.blogspot.fr/2013/04/lz4-streaming-format-final.html
+For streaming unknown amount of data, and compress files of any size, a frame format has been published, and can be consulted within the file [LZ4_Frame_Format.html](LZ4_Frame_Format.html).
