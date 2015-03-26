@@ -89,3 +89,17 @@ The following versions compress data blocks using LZ4 compression algorithm in m
 * __6502 & 65C02 assembly__ decoder, by Peter Ferrie, at http://pferrie.host22.com/misc/appleii.htm
 * __Atari XL/XE assembly__ decoder, by xxl, at http://xxl.atari.pl/?p=1524
 * __65c816 assembly__ decoder, by Olivier Zardini, at http://www.brutaldeluxe.fr/products/crossdevtools/lz4/index.html
+
+## LZ4 is used by
+
+* __Operating Systems__ : Linux, FreeBSD, Illumos, SmartOS
+* __File Systems__ : OpenZFS, Hammer2, SquashFS, LessFS, LeoFS, Grub
+* __Big Data__ : Hadoop, Cassandra, Hbase, Rarelogic, SparkSpark, Hustle
+* __Search Engine__ : Lucene, Solr, Scalyr, kafka
+* __Database__ : MySQL, Tokudb, Delphix, infiniSQL, RocksDB, OlegDB
+* __Games__ : Battlefield 4, Guild Wars 2, Sine Mora, 1000 Tiny Claws
+* __Graphics__ : nVidia, Enlightenment, Xpra, OpenVDB, Scaplib, kanzi
+* __Network__ : freeNAS, openVPN, Netty, dovecot, virtualHere
+* __Storage__ : Datastax, Nimble Storage, Nexenta, K2 Spear, Syneto OS
+* __Caching__ : Zram, HHVM, PHP Zend Optimizer
+* __Other__ : Mozilla Firefox, Bareos, GTKWave, Blosc, Facebook's Mercurial, Nippy, systemd
