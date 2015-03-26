@@ -58,7 +58,8 @@ The LZ4 block compression format is detailed within [lz4_block_format.txt](lz4_b
 
 For streaming unknown amount of data, and compress files of any size, a frame format has been published, and can be consulted within the file [LZ4_Frame_Format.html](LZ4_Frame_Format.html).
 
-## Interoperable LZ4 versions :
+Interoperable LZ4 versions :
+-------------------------
 The following versions are provided for languages beyond the C reference version. They are in conformance with the LZ4 frame specification and are therefore interoperable.
 
 * __Javascript__ : by Pierre Curto, at https://github.com/pierrec/node-lz4
@@ -68,7 +69,8 @@ The following versions are provided for languages beyond the C reference version
 * __Go__ : by Pierre Curto, at https://github.com/pierrec/lz4
 * __Rust__ : by Artem Navrotskiy, at https://github.com/bozaro/lz4-rs
 
-## Other Source versions :
+Other Source versions :
+-------------------------
 The following versions compress data blocks using LZ4 compression algorithm in multiple languages. Each version encapsulates the compressed result into its own header/frame format convention.
 
 * __Java__ : by Adrien Grand, at https://github.com/jpountz/lz4-java
@@ -90,8 +92,8 @@ The following versions compress data blocks using LZ4 compression algorithm in m
 * __Atari XL/XE assembly__ decoder, by xxl, at http://xxl.atari.pl/?p=1524
 * __65c816 assembly__ decoder, by Olivier Zardini, at http://www.brutaldeluxe.fr/products/crossdevtools/lz4/index.html
 
-## LZ4 is used by
-
+LZ4 is used by
+-------------------------
 * __Operating Systems__ : <img src="http://static.commentcamarche.net/www.commentcamarche.net/faq/images/7283-linux-online-inc-s-.png" height=50 alt="Linux"/> [Linux](https://github.com/torvalds/linux), <img src="http://blog.xen.org/wp-content/uploads/2014/01/Freebsd-logo.png" height=50 alt="FreeBSD"/> [FreeBSD](http://www.freebsd.org/), <img src="http://cloud.ohloh.net/attachments/38708/64x64-RGB_med.png" height=50 alt="Illumos"/> [Illumos](http://wiki.illumos.org/display/illumos/illumos+Home), <img src="http://everycity.co.uk/wp-content/uploads/logos/supported/platforms/smartos_200_200.png" height=50 alt="SmartOS"/> [SmartOS](http://smartos.org/)
 * __File Systems__ : OpenZFS, Hammer2, SquashFS, LessFS, LeoFS, Grub
 * __Big Data__ : Hadoop, Cassandra, Hbase, Rarelogic, SparkSpark, Hustle
