@@ -9,4 +9,4 @@
  * LZ4 for Windows : update version & installer
  * New block checksum mode ? (linked block mode)
  * Multi-threaded compression (lz4io) ?
- * Faster compression mode ?
+ * Faster compression mode ? -c0 ?
