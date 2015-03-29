@@ -4,7 +4,6 @@ Last revised: 2015-03-26;
 Author : Yann Collet
 
 
-
 This small specification intents to provide enough information
 to anyone willing to produce LZ4-compatible compressed data blocks
 using any programming language.
@@ -95,6 +94,7 @@ Parsing restrictions
 -----------------------
 There are specific parsing rules to respect in order to remain compatible
 with assumptions made by the decoder :
+
 1. The last 5 bytes are always literals
 2. The last match must start at least 12 bytes before end of block
 Consequently, a block with less than 13 bytes cannot be compressed.
