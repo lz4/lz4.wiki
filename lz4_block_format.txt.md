@@ -1,6 +1,6 @@
 LZ4 Block Format Description
 ============================
-Last revised: 2015-03-26;
+Last revised: 2015-03-26.
 Author : Yann Collet
 
 
@@ -97,7 +97,6 @@ with assumptions made by the decoder :
 
 1. The last 5 bytes are always literals
 2. The last match must start at least 12 bytes before end of block
-
    Consequently, a block with less than 13 bytes cannot be compressed.
 
 These rules are in place to ensure that the decoder
