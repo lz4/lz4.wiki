@@ -25,7 +25,7 @@ The reference system uses a Core i5-4300U @1.9GHz.
 Benchmark evaluates the compression of reference [Silesia Corpus](http://sun.aei.polsl.pl/~sdeor/index.php?page=silesia) in single-thread mode.
 
 |  Compressor       | Ratio   | Compression | Decompression |
-|  ----------       | -----   | ----------- | ------------- |
+|  ----------       | ------- | -----------:| -------------:|
 |  memcpy           |  1.000  | 4200 MB/s   |   4200 MB/s   |
 |  RLE64 v3.0       |  1.029  | 2800 MB/s   |   2800 MB/s   |
 |  density -c1      |  1.592  |  700 MB/s   |    920 MB/s   |
