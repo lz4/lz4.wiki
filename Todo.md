@@ -5,7 +5,7 @@
    - with configurable generated size
  * New Homepage (on Github, see #55)
 
- * lz4frame decompression context : option to limit max allocated memory (buffers size) ?
+ * lz4frame decompression context : limit max allocated memory (buffers size) ?
  * Add Carlo Medas intermediate compression mode
  * LZ4 for Windows : update version & installer
  * New block checksum mode ? (linked block mode)
