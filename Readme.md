@@ -7,6 +7,7 @@ scalable with multi-cores CPU.
 It also features an extremely fast decoder, 
 with speed in multiple GB/s per core, 
 typically reaching RAM speed limits on multi-core systems.
+
 A high compression derivative, called LZ4_HC, is also provided. 
 It trades CPU time for compression ratio.
 
