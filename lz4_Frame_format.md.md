@@ -61,9 +61,9 @@ and associated error message explaining which parameter is unsupported.
 General Structure of LZ4 Frame format
 -------------------------------------
 
-| MagicNb | F. Descriptor | Block | Block | (...) | Block | EndMark | CheckSum|
-|:-------:|:-------------:| ----- | ----- | ----- | ----- | ------- | ------- |
-| 4 bytes |  3-11 bytes   |       |       |       |       | 4 bytes | 4 bytes | 
+| MagicNb | F. Descriptor | Block | (...) | EndMark | C. Checksum |
+|:-------:|:-------------:| ----- | ----- | ------- | ----------- |
+| 4 bytes |  3-11 bytes   |       |       | 4 bytes |   4 bytes   | 
 
 __Magic Number__
 
