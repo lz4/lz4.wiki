@@ -5,7 +5,7 @@
    - with configurable generated size
  * lz4 -c0 => fast mode ?
    - integrate into lz4frame ?
-      + requires LZ4_compress_fast_continue ?
+      + requires LZ4_compress_fast_continue() ?
 
  * lz4frame decompression context : limit max allocated memory (buffers size) ?
  * Add Carlo Medas intermediate compression mode
