@@ -3,7 +3,9 @@
  * More efficient FCS content size format => 1 & 2 bytes
  * Fullbench : should work "out of the box", using synthetic data (datagen)
    - with configurable generated size
- * New Homepage (on Github, see #55)
+ * lz4 -c0 => fast mode ?
+   - integrate into lz4frame ?
+      + requires LZ4_compress_fast_continue ?
 
  * lz4frame decompression context : limit max allocated memory (buffers size) ?
  * Add Carlo Medas intermediate compression mode
