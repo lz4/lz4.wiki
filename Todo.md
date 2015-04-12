@@ -1,8 +1,8 @@
- * Move default block mode to 64 KB linked blocks (r129 ?)
  * Make sparse file support default
- * More efficient FCS content size format => 1 & 2 bytes
  * Fullbench : should work "out of the box", using synthetic data (datagen)
    - with configurable generated size
+ * Move default block mode to 64 KB linked blocks (r129 ?)
+ * More efficient FCS content size format => 1 & 2 bytes
  * lz4 -c0 => fast mode ?
    - integrate into lz4frame ?
       + requires LZ4_compress_fast_continue() ?
