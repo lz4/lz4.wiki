@@ -11,6 +11,7 @@
  * lz4frame decompression context : parameter to limit max possible memory ?
  * Add Carlo Medas intermediate compression mode
  * LZ4 for Windows : update version & installer
- * New block checksum mode ? (linked block mode)
+ * New block checksum mode ?
+   - block content checksum ?
  * Multi-threaded compression (lz4io) ?
- * Faster compression mode ? -c0 ?
+
