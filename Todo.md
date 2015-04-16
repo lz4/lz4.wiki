@@ -1,7 +1,7 @@
  * Make sparse file support default
  * Fullbench : should work "out of the box", using synthetic data (datagen)
    - with configurable generated size
- * Move default block mode to 64 KB linked blocks (r129 ?)
+ * Move default block mode to 64 KB linked blocks (r130 ?)
  * lz4frame should support block checksum
  * More efficient FCS content size format => 1 & 2 bytes
  * lz4 -c0 => fast mode ?
