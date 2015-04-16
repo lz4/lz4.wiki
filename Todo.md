@@ -8,7 +8,7 @@
    - integrate into lz4frame ?
       + requires LZ4_compress_fast_continue() ?
 
- * lz4frame decompression context : limit max allocated memory (buffers size) ?
+ * lz4frame decompression context : parameter to limit max possible memory ?
  * Add Carlo Medas intermediate compression mode
  * LZ4 for Windows : update version & installer
  * New block checksum mode ? (linked block mode)
