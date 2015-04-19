@@ -2,7 +2,7 @@
    - with configurable generated size
  * Move default block mode to 64 KB linked blocks (r130 ?)
  * lz4frame should support block checksum
- * LZ4F_compressFrame() : content size is currently default, should it still be ?
+ * LZ4F_compressFrame() : content size is currently default, should it be disabled ?
  * More efficient FCS content size format => 1 & 2 bytes
  * lz4 -c0 => fast mode ?
    - integrate into lz4frame ?
