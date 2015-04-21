@@ -1,5 +1,5 @@
  * lz4frame should support block checksum
- * Update lz4 test programes to newer lz4 function names `LZ4_compress_safe()`
+ * Update lz4 test programs to newer lz4 function names `LZ4_compress_safe()`
  * Fullbench : should work "out of the box", using synthetic data (datagen)
    - with configurable generated size
  * Move default block mode to 64 KB linked blocks (r130 ?)
