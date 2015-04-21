@@ -1,4 +1,3 @@
- * LZ4F_compressFrame() : content size is currently default, should it be disabled ?
  * lz4frame should support block checksum
  * Update lz4 test programes to newer lz4 function names `LZ4_compress_safe()`
  * Fullbench : should work "out of the box", using synthetic data (datagen)
