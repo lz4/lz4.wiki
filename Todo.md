@@ -1,3 +1,4 @@
+ * LZ4_compress_fast() => into lz4_static.h, because new
  * lz4frame should support block checksum
  * Update lz4 test programs to newer lz4 function names `LZ4_compress_safe()`
  * Fullbench : should work "out of the box", using synthetic data (datagen)
