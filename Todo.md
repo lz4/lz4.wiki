@@ -1,4 +1,5 @@
  * lz4frame should support block checksum (spec 1.5.1)
+   + First decoder, then encoder
  * Update lz4 test programs to newer lz4 function names `LZ4_compress_safe()`
  * Fullbench : should work "out of the box", using synthetic data (datagen)
    - with configurable generated size
