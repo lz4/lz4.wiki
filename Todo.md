@@ -1,5 +1,4 @@
- * move functions safe/fast to fast/faster ?
- * lz4frame should support block checksum
+ * lz4frame should support block checksum (spec 1.5.1)
  * Update lz4 test programs to newer lz4 function names `LZ4_compress_safe()`
  * Fullbench : should work "out of the box", using synthetic data (datagen)
    - with configurable generated size
