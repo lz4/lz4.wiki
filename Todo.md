@@ -6,7 +6,7 @@
  * More efficient FCS content size format => 1 & 2 bytes
    - start by enabling decoder, then a few versions later, the encoder
  * Integrate `LZ4_compress_fast()` modes into lz4frame
-   - using negative compressionLevels
+   - using negative compression levels
    - integrate into cli too ? how ? -0 ?
 
  * lz4frame decompression context : parameter to limit max possible memory ?
