@@ -8,6 +8,7 @@
    - integrate into cli too ? how ? -0 ?
  * More efficient FCS content size format => 1 & 2 bytes
    - start by enabling decoder, then a few versions later, the encoder
+     as it is supposed to be triggered automatically
 
  * lz4frame decompression context : parameter to limit max possible memory ?
  * Add Carlo Medas intermediate compression mode
