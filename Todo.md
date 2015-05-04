@@ -3,11 +3,11 @@
  * Fullbench : should work "out of the box", using synthetic data (datagen)
    - with configurable generated size
  * Move default block mode to 64 KB linked blocks (r130 ?)
- * More efficient FCS content size format => 1 & 2 bytes
-   - start by enabling decoder, then a few versions later, the encoder
  * Integrate `LZ4_compress_fast()` modes into lz4frame
    - using negative compression levels
    - integrate into cli too ? how ? -0 ?
+ * More efficient FCS content size format => 1 & 2 bytes
+   - start by enabling decoder, then a few versions later, the encoder
 
  * lz4frame decompression context : parameter to limit max possible memory ?
  * Add Carlo Medas intermediate compression mode
@@ -15,4 +15,3 @@
  * New block checksum mode ?
    - block content checksum ?
  * Multi-threaded compression (lz4io) ?
-
