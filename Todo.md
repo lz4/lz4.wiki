@@ -5,9 +5,8 @@
  * Move default block mode to 64 KB linked blocks (r130 ?)
  * More efficient FCS content size format => 1 & 2 bytes
    - start by enabling decoder, then a few versions later, the encoder
- * `LZ4_compress_fast()` mode ?
-   - integrate into lz4frame ?
-      + requires LZ4_compress_fast_continue() ?
+ * Integrate `LZ4_compress_fast()` modes into lz4frame
+      + using negative compressionLevels
    - integrate into cli 
       + -0 ?
 
