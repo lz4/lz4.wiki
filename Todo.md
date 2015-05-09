@@ -1,8 +1,9 @@
+ * fast hash for ARM
+ * Move default block mode to 64 KB linked blocks (r130 ?)
  * lz4frame should support block checksum (spec 1.5.1)
  * Update lz4 test programs (fuzzer) to newer function names 
  * Fullbench : should work "out of the box", using synthetic data (datagen)
    - with configurable generated size
- * Move default block mode to 64 KB linked blocks (r130 ?)
  * Integrate `LZ4_compress_fast()` modes into lz4frame
    - using negative compression levels
    - integrate into cli too ? how ? -0 ?
