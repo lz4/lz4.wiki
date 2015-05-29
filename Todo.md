@@ -1,3 +1,4 @@
+ * restore fuzzer suite
  * fast hash for ARM
  * Move default block mode to 64 KB linked blocks (r130 ?)
  * lz4frame should support block checksum (spec 1.5.1)
