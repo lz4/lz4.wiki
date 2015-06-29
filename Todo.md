@@ -17,6 +17,7 @@
 
  * lz4 hc : special mode, to use less memory;
    + especially for external dictionary mode
+   + end dictionary on 64KB border
  * lz4frame decompression context : parameter to limit max possible memory ?
  * Add Carlo Medas intermediate compression mode
  * LZ4 for Windows : update version & installer
