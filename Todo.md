@@ -1,6 +1,6 @@
  * fast hash for ARM (requires an ARM target to measure)
  * make a test, which proves coexistence of liblz4 with another library integrating xxHash
- * Move default block mode to 64 KB linked blocks (r131 ?)
+ * Move default block mode to 64 KB linked blocks (r132 ?)
  * Add mingw and cygwin test on Appveyor
    + Then, add multiple Visual versions
  * add simple "one-pass" lz4frame decoder
