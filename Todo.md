@@ -1,5 +1,6 @@
  * Visual project enables automatic analyzer
  * fast hash for ARM (requires an ARM target to measure)
+ * make a test, which proves coexistence of liblz4 with another library integrating xxHash
  * Move default block mode to 64 KB linked blocks (r131 ?)
  * add simple "one-pass" lz4frame decoder
  * lz4frame should support block checksum (spec 1.5.1)
