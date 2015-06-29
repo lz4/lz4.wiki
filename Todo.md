@@ -1,4 +1,3 @@
- * restore fuzzer suite
  * Visual project enables automatic analyzer
  * fast hash for ARM (requires an ARM target to measure)
  * Move default block mode to 64 KB linked blocks (r131 ?)
