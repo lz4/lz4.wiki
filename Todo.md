@@ -1,3 +1,4 @@
+ * maybe -DXXH_NAMESPACE should be in another variable than CFLAGS. CPPFLAGS maybe ?
  * fast hash for ARM (requires an ARM target to measure)
  * make a test, which proves coexistence of liblz4 with another library integrating xxHash
  * Move default block mode to 64 KB linked blocks (r132 ?)
