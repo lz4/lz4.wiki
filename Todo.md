@@ -1,9 +1,7 @@
- * maybe -DXXH_NAMESPACE should be in another variable than CFLAGS. CPPFLAGS maybe ?
- * fast hash for ARM (requires an ARM target to measure)
- * make a test, which proves coexistence of liblz4 with another library integrating xxHash
  * Move default block mode to 64 KB linked blocks (r132 ?)
  * Add mingw and cygwin test on Appveyor
    + Then, add multiple Visual versions
+ * fast hash for ARM (requires an ARM target to measure)
  * add simple "one-pass" lz4frame decoder
  * lz4frame should support block checksum (spec 1.5.1)
  * Update lz4 test programs (fuzzer) to newer function names 
