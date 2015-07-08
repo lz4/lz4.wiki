@@ -1,4 +1,5 @@
  * Move default block mode to 64 KB linked blocks (r132 ?)
+ * lz4 hc should have stack/heap choice like lz4 fast
  * Add mingw and cygwin test on Appveyor
    + Then, add multiple Visual versions
  * fast hash for ARM (requires an ARM target to measure)
