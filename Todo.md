@@ -15,6 +15,7 @@
    - start by enabling decoder, then a few versions later, the encoder
      as it is supposed to be triggered automatically
 
+### Research
  * lz4 hc : special mode, to use less memory;
    + especially for external dictionary mode
    + end dictionary on 64KB border
@@ -24,3 +25,4 @@
  * New block checksum mode ?
    - block content checksum ?
  * Multi-threaded compression (lz4io) ?
+ * LZ4F_compressBlockBound() ? useful ?
