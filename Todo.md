@@ -1,5 +1,9 @@
+ * cli : support --help
+ * cli : --help and --version should write to stdout
+ * lz4io : check for write error on close (/dev/full)
  * Move default block mode to 64 KB linked blocks (r132 ?)
  * lz4 hc should have stack/heap choice like lz4 fast
+ * more fuzzer tests using afl
  * Add mingw and cygwin test on Appveyor
    + Then, add multiple Visual versions
  * fast hash for ARM (requires an ARM target to measure)
@@ -16,6 +20,7 @@
      as it is supposed to be triggered automatically
 
 ### Research
+ * universal U16
  * lz4 hc : special mode, to use less memory;
    + especially for external dictionary mode
    + end dictionary on 64KB border
