@@ -2,10 +2,13 @@
  * cli : --help and --version should write to stdout
  * lz4io : check for write error on close (/dev/full)
  * Move default block mode to 64 KB linked blocks (r132 ?)
+ * replace ERROR_GENERIC with more specific error messages within lz4frame
+ * implement error codes within lz4.c
  * lz4 hc should have stack/heap choice like lz4 fast
  * more fuzzer tests using afl
  * Add mingw and cygwin test on Appveyor
-   + Then, add multiple Visual versions
+    + Use Takayuki's contribution
+    + Then, add multiple Visual versions
  * fast hash for ARM (requires an ARM target to measure)
  * add simple "one-pass" lz4frame decoder
  * lz4frame should support block checksum (spec 1.5.1)
