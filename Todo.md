@@ -4,6 +4,7 @@
  * Move default block mode to 64 KB linked blocks (r132 ?)
  * replace ERROR_GENERIC with more specific error messages within lz4frame
  * implement error codes within lz4.c
+ * new implementation of LZ4_decompress_partial(), able to stop at exactly requested limit
  * lz4 hc should have stack/heap choice like lz4 fast
  * more fuzzer tests using afl
  * Add mingw and cygwin test on Appveyor
