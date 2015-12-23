@@ -25,6 +25,7 @@
 
 ### Research
  * universal U16
+ * reduce performance difference at `-O2` setting
  * lz4 hc : special mode, to use less memory;
    + especially for external dictionary mode
    + end dictionary on 64KB border
