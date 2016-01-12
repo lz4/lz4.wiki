@@ -25,6 +25,7 @@
      as it is supposed to be triggered automatically
 
 ### Research
+ * consider making lz4 build reproducible
  * universal U16
  * reduce performance difference at `-O2` setting
  * lz4 hc : special mode, to use less memory;
