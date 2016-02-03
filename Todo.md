@@ -5,6 +5,8 @@
  * replace ERROR_GENERIC with more specific error messages within lz4frame
  * implement error codes within lz4.c
    + similar to lz4f or zstd
+ * remove or reduce parsing restrictions in LZ4 decoder
+   + but not in LZ4 encoder yet
  * new implementation of LZ4_decompress_partial(), able to stop at exactly requested limit
  * lz4 hc should have stack/heap choice like lz4 fast
  * more fuzzer tests using afl
