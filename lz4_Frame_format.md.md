@@ -26,7 +26,7 @@ The purpose of this document is to define a lossless compressed data format,
 that is independent of CPU type, operating system, 
 file system and character set, suitable for 
 File compression, Pipe and streaming compression 
-using the [LZ4 algorithm](http://www.lz4.info).
+using the [LZ4 algorithm](http://www.lz4.org).
 
 The data can be produced or consumed, 
 even for an arbitrarily long sequentially presented input data stream,
@@ -63,7 +63,7 @@ General Structure of LZ4 Frame format
 
 | MagicNb | F. Descriptor | Block | (...) | EndMark | C. Checksum |
 |:-------:|:-------------:| ----- | ----- | ------- | ----------- |
-| 4 bytes |  3-11 bytes   |       |       | 4 bytes |   4 bytes   | 
+| 4 bytes |  3-11 bytes   |       |       | 4 bytes | 0-4 bytes   | 
 
 __Magic Number__
 
@@ -201,17 +201,16 @@ shall not be able to decode such a frame.
 
 __Content Size__
 
-This is the original (uncompressed) size.
+This is the original (uncompressed) size of the full frame content.
 This information is optional, and only present if the associated flag is set.
-Content size is provided using unsigned 8 Bytes, for a maximum of 16 HexaBytes.
-Format is Little endian.
-This value is informational.
-It can be safely skipped by a conformant decoder.
+Content size is provided using unsigned 8 Bytes, in Little endian convention.
+This value is mostly informational, typically for display or external memory allocation.
+It can be skipped by a decoder, or used to add a decoding restriction or validate content correctness.
 
 __Header Checksum__
 
 One-byte checksum of combined descriptor fields, including optional ones.
-The value is the second byte of xxh32() : ` (xxh32()>>8) & 0xFF } `
+The value is the second byte of xxh32() : ` (xxh32()>>8) & 0xFF `
 using zero as a seed,
 and the full Frame Descriptor as an input
 (including optional fields when they are present).
@@ -229,26 +228,33 @@ Data Blocks
 
 __Block Size__
 
-This field uses 4-bytes, format is little-endian.
+This field uses 4-bytes, in little-endian convention.
 
-The highest bit is “1” if data in the block is uncompressed.
+The highest bit is set to “1” if following data is uncompressed.
 
-The highest bit is “0” if data in the block is compressed by LZ4.
+The highest bit is set to “0” if following data is compressed by LZ4.
 
-All other bits give the size, in bytes, of the following data block
-(the size does not include the block checksum if present).
+All other bits give the size, in bytes, of following data block.
+Size does not include the block checksum if present.
 
-Block Size shall never be larger than Block Maximum Size.
-Such a thing could happen for incompressible source data. 
-In such case, such a data block shall be passed in uncompressed format.
+Block Size must be smaller or equal to Block Maximum Size.
+As a consequence, incompressible source data
+which would end up being larger after lz4 compression
+must be stored in uncompressed format to respect this condition.
+A larger than authorized size is treated as an error.
 
 __Data__
 
 Where the actual data to decode stands.
-It might be compressed or not, depending on previous field indications.
-Uncompressed size of Data can be any size, up to “block maximum size”.
-Note that data block is not necessarily full : 
-an arbitrary “flush” may happen anytime. Any block can be “partially filled”.
+Depending on previous field, it might be compressed or not.
+
+If compressed, data must respect the [LZ4 Block format] specification.
+
+Uncompressed data size can be any value up to Block Maximum Size.
+Hence, do not expect it to fill entirely a block :
+an arbitrary “flush” may happen anytime. 
+
+[LZ4 Block format]: lz4_Block_format.md
 
 __Block checksum__
 
@@ -283,7 +289,6 @@ it’s recommended to start with a zero-byte LZ4 frame
 followed by a skippable frame.
 This will make it easier for file type identifiers.
 
- 
 __Magic Number__
 
 4 Bytes, Little endian format.
@@ -341,8 +346,8 @@ Data is always compressed, even when compression is detrimental.
 
 __EndMark__
 
-End of compressed stream is implicit.
-It needs to be followed by a standard EOF (End Of File) signal,
+End of legacy frame is implicit only.
+It must be followed by a standard EOF (End Of File) signal,
 wether it is a file or a stream.
 
 Alternatively, if the frame is followed by a valid Frame Magic Number,
