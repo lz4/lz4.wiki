@@ -1,6 +1,6 @@
  * cli : --help and --version should write to stdout
  * lz4io : check for write error on close (/dev/full)
- * Move default block mode to 64 KB linked blocks (r132 ?)
+ * Move default block mode to 64 KB linked blocks (future ?)
  * replace ERROR_GENERIC with more specific error messages within lz4frame
  * implement error codes within lz4.c
    + similar to lz4f or zstd
