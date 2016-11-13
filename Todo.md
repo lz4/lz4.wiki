@@ -14,7 +14,6 @@
  * fast hash for ARM (requires an ARM target to measure)
  * add simple "one-pass" lz4frame decoder
  * lz4frame should support block checksum (spec 1.5.1)
- * Update lz4 test programs (fuzzer) to newer function names 
  * Fullbench : should work "out of the box", using synthetic data (datagen)
    - with configurable generated size
  * Integrate `LZ4_compress_fast()` modes into lz4frame
@@ -25,9 +24,9 @@
      as it is supposed to be triggered automatically
 
 ### Research
- * consider making lz4 build reproducible
  * universal U16
  * reduce performance difference at `-O2` setting
+   + looks fine on most targets. Remains gcc 4.x
  * lz4 hc : special mode, to use less memory;
    + especially for external dictionary mode
    + end dictionary on 64KB border
