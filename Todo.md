@@ -1,4 +1,3 @@
- * cli : support --help
  * cli : --help and --version should write to stdout
  * lz4io : check for write error on close (/dev/full)
  * Move default block mode to 64 KB linked blocks (r132 ?)
