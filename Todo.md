@@ -5,6 +5,7 @@
  * replace ERROR_GENERIC with more specific error messages within lz4frame
  * implement error codes within lz4.c
    + similar to lz4f or zstd
+   - but seems very hard without breaking API. Might be a future (v2?) topic
  * remove or reduce parsing restrictions in LZ4 decoder
    + but not in LZ4 encoder yet
  * new implementation of LZ4_decompress_partial(), able to stop at exactly requested limit
