@@ -1,7 +1,7 @@
 ## LZ4 library manual
 
 Is part of git repository :
-http://htmlpreview.github.com/?https://github.com/lz4/lz4/blob/master/doc/lz4_manual.html
+https://htmlpreview.github.com/?https://github.com/lz4/lz4/blob/master/doc/lz4_manual.html
 
 ## LZ4 block compression format 
 
