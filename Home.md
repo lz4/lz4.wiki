@@ -19,8 +19,8 @@ Furthermore, there is a need for many systems to compress data in an interoperab
 For both objectives, a Frame format has been specified, and is now provided within library lz4frame.
 The frame format is documented here : 
 
-https://github.com/lz4/lz4/blob/master/doc/lz4_Frame_format.md
-http://fastcompression.blogspot.in/2013/04/lz4-streaming-format-final.html
-https://docs.google.com/document/d/1gZbUoLw5hRzJ5Q71oPRN6TO4cRMTZur60qip-TE7BhQ/edit
+- https://github.com/lz4/lz4/blob/master/doc/lz4_Frame_format.md
+- https://fastcompression.blogspot.com/2013/04/lz4-streaming-format-final.html
+- https://docs.google.com/document/d/1gZbUoLw5hRzJ5Q71oPRN6TO4cRMTZur60qip-TE7BhQ/edit
 
 
