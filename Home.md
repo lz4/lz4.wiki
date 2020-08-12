@@ -6,7 +6,7 @@ http://htmlpreview.github.com/?https://github.com/lz4/lz4/blob/master/doc/lz4_ma
 ## LZ4 block compression format 
 
 This is a blog post explaining in detail how compressed data is represented.
-http://fastcompression.blogspot.in/2011/05/lz4-explained.html
+https://fastcompression.blogspot.com/2011/05/lz4-explained.html
 
 It is also part of git repository : 
 https://github.com/lz4/lz4/blob/master/doc/lz4_Block_format.md
